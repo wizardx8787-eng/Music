@@ -80,9 +80,9 @@ OWNER_ID: int = int(os.getenv("OWNER_ID", "8712938014"))
 # 3) VC Music/Video Bot ke liye (Dusri Assistant ID jo VC join karegi):
 #    API_ID & API_HASH -> https://my.telegram.org se milenge
 #    STRING_SESSION    -> Pyrogram v2 String Session (apni dusri ID ka)
-API_ID: int = int(os.getenv("API_ID", "36734674"))
-API_HASH: str = os.getenv("API_HASH", "818df1a4215ea58c4f9ffd91329348d2")
-STRING_SESSION: str = os.getenv("STRING_SESSION", "BQIwhtIAdDfV7YAexDbbrPPAdZLBm2EEnXGeQvm6EjJH1W-fD8h-SXWRJZpXsaQPIIfFu3KUW6sA-nsfrYbmLgxOmfSaLN5pm3FVE6fGmEH8VtDoU5ceuX4_1TziFjMQHTSExTtD8ZnU2cyGyktk0MssCvxhbqxoDS8VRSX04_swU3CQUuxM2Y7RyeqCmokjgHneSg1TQaowSJ-zPt5saGbNum2WgAaCy7QkF3HKjdPq_zXRg0T8NFSSdwTDi0EqDxCKgIQoEK8WoZblExYkSG5h3Hk2-Wxytqu3qkyg3_s9O4Kog1W2XDCe4uNKeQKu2d0W0IrnghqWe-rPgKe8-B1Pyx6GKwAAAAIk0VMcAA")
+API_ID: int = int(os.getenv("36734674"))
+API_HASH: str = os.getenv("818df1a4215ea58c4f9ffd91329348d2")
+STRING_SESSION: str = os.getenv("BQIwhtIAdDfV7YAexDbbrPPAdZLBm2EEnXGeQvm6EjJH1W-fD8h-SXWRJZpXsaQPIIfFu3KUW6sA-nsfrYbmLgxOmfSaLN5pm3FVE6fGmEH8VtDoU5ceuX4_1TziFjMQHTSExTtD8ZnU2cyGyktk0MssCvxhbqxoDS8VRSX04_swU3CQUuxM2Y7RyeqCmokjgHneSg1TQaowSJ-zPt5saGbNum2WgAaCy7QkF3HKjdPq_zXRg0T8NFSSdwTDi0EqDxCKgIQoEK8WoZblExYkSG5h3Hk2-Wxytqu3qkyg3_s9O4Kog1W2XDCe4uNKeQKu2d0W0IrnghqWe-rPgKe8-B1Pyx6GKwAAAAIk0VMcAA")
 
 DB_PATH: str = "wizard_mega_bot.db"
 
