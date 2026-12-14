@@ -72,10 +72,10 @@ from telegram.ext import (
 #  CONFIGURATION — YAHAN APNE DETAILS FILL KARO!
 # ==============================================================================
 # 1) Main Bot Token (@BotFather se milega) — REQUIRED
-BOT_TOKEN: str = os.getenv("BOT_TOKEN", "9203838510:AAEuis0rPL_cXKKKBmVS3K_f6uPT8ZcnGto")
+BOT_TOKEN: str = os.getenv("9203838510:AAEuis0rPL_cXKKKBmVS3K_f6uPT8ZcnGto")
 
 # 2) Apna Telegram Numeric ID (@userinfobot se milega) — OPTIONAL (/broadcast, /stats)
-OWNER_ID: int = int(os.getenv("OWNER_ID", "8712938014"))
+OWNER_ID: int = int(os.getenv("8712938014"))
 
 # 3) VC Music/Video Bot ke liye (Dusri Assistant ID jo VC join karegi):
 #    API_ID & API_HASH -> https://my.telegram.org se milenge
